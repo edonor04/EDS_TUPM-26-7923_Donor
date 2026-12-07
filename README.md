@@ -94,10 +94,3 @@ The dataset contains one sensor node, so a comparison between different ponds or
 Al-Khaldi, A. M., Dhandapani, R., & Al-Badri, M. A. (2026). *Preliminary Field Evaluation of a Low-Cost IoT Workflow for Dissolved Oxygen Monitoring and Short-Horizon Forecasting in Nile Tilapia Pond Aquaculture*. Sensors, 26(13), 4242. https://doi.org/10.3390/s26134242
 
 The repository states that the dataset is licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. Keep the attribution and indicate modifications when redistributing adapted material. The original license is included in `data/source_dataset/LICENSE`.
-
-## Before submission
-
-- Confirm with your instructor that this dataset and the chosen analysis are acceptable for the AQU-01 requirements.
-- Keep the report aligned with the actual app: descriptive statistics and exploratory risk screening, not a newly trained anoxic-event prediction model.
-- If a prediction model is later added, define a defensible future target, use chronological train/test separation, compare against a baseline, and report validation metrics.
-- Do not commit `.env`, the SQLite account database, or your local `.venv`.
